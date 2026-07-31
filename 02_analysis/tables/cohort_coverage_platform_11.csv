@@ -1,0 +1,12 @@
+cohort,tier,platform,cov_source,BSPSD_cov,pct,total_genes,n,events
+GSE68465,core,?,gene_symbol_matrix,200/200,100.0,13238,-1,-1
+GSE72094,core,?,gene_symbol_matrix,194/200,97.0,22116,-1,-1
+GSE31210,core,?,gene_symbol_matrix,200/200,100.0,22881,-1,-1
+GSE50081,core,?,gene_symbol_matrix,200/200,100.0,22881,-1,-1
+GSE11969,added,?,expr_clean_ORIGINAL,146/200,73.0,8851,149,74
+GSE13213,added,GPL6480,expr_clean_ORIGINAL,197/200,98.0,19281,117,49
+GSE26939,added,?,expr_clean_ORIGINAL,117/200,58.0,8257,115,66
+GSE30219,added,GPL570,merged,200/200,100.0,31784,289,196
+GSE37745,added,?,merged,200/200,100.0,31784,196,145
+GSE41271,added,GPL6884,merged,178/200,89.0,38288,274,123
+GSE68571,added,GPL80,merged,125/200,62.0,6257,86,24

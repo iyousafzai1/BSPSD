@@ -1,0 +1,17 @@
+cohort,signature,c_best
+GSE72094,Song_immune_4gene,0.5187
+GSE72094,Necroptosis_8gene,0.5026
+GSE72094,Huang_6gene,0.5958
+GSE72094,Zhou_TLCR_3gene,0.5109
+GSE68465,Song_immune_4gene,0.5037
+GSE68465,Necroptosis_8gene,0.5162
+GSE68465,Huang_6gene,0.598
+GSE68465,Zhou_TLCR_3gene,0.5208
+GSE31210,Song_immune_4gene,0.5064
+GSE31210,Necroptosis_8gene,0.6147
+GSE31210,Huang_6gene,0.6823
+GSE31210,Zhou_TLCR_3gene,0.5276
+GSE50081,Song_immune_4gene,0.5729
+GSE50081,Necroptosis_8gene,0.5001
+GSE50081,Huang_6gene,0.591
+GSE50081,Zhou_TLCR_3gene,0.5037

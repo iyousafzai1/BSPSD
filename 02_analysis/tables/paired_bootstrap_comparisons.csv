@@ -1,0 +1,33 @@
+cohort,model_a,model_b,c_a,c_b,delta,ci_lo,ci_hi,p_value,n_patients,n_events,n_boot,method,coverage_b,note
+GSE68465,Soft-BSPSD-200,Zhou 2022 (3g),0.6306,0.5695,0.0611,0.0189,0.1061,0.003,442,236,2000,paired patient-level bootstrap,3/3,
+GSE68465,Soft-BSPSD-200,Liu 2019 glycolysis (4g),0.6306,0.5908,0.0398,0.0026,0.0763,0.046,442,236,2000,paired patient-level bootstrap,4/4,
+GSE68465,Soft-BSPSD-200,Huang 2016 NSCLC (6g),0.6306,0.4946,0.136,0.0786,0.1892,0.001,442,236,2000,paired patient-level bootstrap,5/6,
+GSE68465,Soft-BSPSD-200,Mo 2020 hypoxia (4g),0.6306,0.6211,0.0095,-0.0275,0.0455,0.6227,442,236,2000,paired patient-level bootstrap,4/4,
+GSE68465,Soft-BSPSD-200,Wang 2020 immune (18g),0.6306,0.6296,0.001,-0.0366,0.0411,0.9775,442,236,2000,paired patient-level bootstrap,15/18,
+GSE68465,Soft-BSPSD-200,L2-Cox reference,0.6306,0.5431,0.0875,,,,442,236,0,NOT COMPUTABLE - no paired test,n/a,"per-patient linear predictors for the L2-Cox reference are not stored anywhere in the repository and are not reproducible from OLD_tcga_cox_reference_coefficients.csv (cohort-adaptive scoring); delta is a difference of point estimates only, with no valid CI or p-value"
+GSE72094,Soft-BSPSD-200,Zhou 2022 (3g),0.6736,0.6022,0.0713,0.0244,0.1204,0.007,398,113,2000,paired patient-level bootstrap,3/3,
+GSE72094,Soft-BSPSD-200,Liu 2019 glycolysis (4g),0.6736,0.6076,0.0659,0.0156,0.1244,0.011,398,113,2000,paired patient-level bootstrap,4/4,
+GSE72094,Soft-BSPSD-200,Huang 2016 NSCLC (6g),0.6736,0.6047,0.0689,0.008,0.1256,0.027,398,113,2000,paired patient-level bootstrap,6/6,
+GSE72094,Soft-BSPSD-200,Mo 2020 hypoxia (4g),0.6736,0.6332,0.0403,-0.0047,0.0865,0.09,398,113,2000,paired patient-level bootstrap,4/4,
+GSE72094,Soft-BSPSD-200,Song 2022 necroptosis (5g),0.6736,0.6465,0.0271,-0.0153,0.0703,0.2049,398,113,2000,paired patient-level bootstrap,5/5,
+GSE72094,Soft-BSPSD-200,Wang 2020 immune (18g),0.6736,0.6529,0.0207,-0.0219,0.0629,0.3188,398,113,2000,paired patient-level bootstrap,17/18,
+GSE72094,Soft-BSPSD-200,L2-Cox reference,0.6736,0.6803,-0.0067,,,,398,113,0,NOT COMPUTABLE - no paired test,n/a,"per-patient linear predictors for the L2-Cox reference are not stored anywhere in the repository and are not reproducible from OLD_tcga_cox_reference_coefficients.csv (cohort-adaptive scoring); delta is a difference of point estimates only, with no valid CI or p-value"
+GSE31210,Soft-BSPSD-200,Zhou 2022 (3g),0.5618,0.6046,-0.0427,-0.1347,0.0426,0.3258,226,35,2000,paired patient-level bootstrap,3/3,
+GSE31210,Soft-BSPSD-200,Liu 2019 glycolysis (4g),0.5618,0.5193,0.0426,-0.0737,0.161,0.4818,226,35,2000,paired patient-level bootstrap,4/4,
+GSE31210,Soft-BSPSD-200,Huang 2016 NSCLC (6g),0.5618,0.6022,-0.0403,-0.1991,0.1189,0.6147,226,35,2000,paired patient-level bootstrap,6/6,
+GSE31210,Soft-BSPSD-200,Mo 2020 hypoxia (4g),0.5618,0.6571,-0.0952,-0.1927,-0.0097,0.026,226,35,2000,paired patient-level bootstrap,4/4,
+GSE31210,Soft-BSPSD-200,Song 2022 necroptosis (5g),0.5618,0.5202,0.0416,-0.0724,0.1532,0.4758,226,35,2000,paired patient-level bootstrap,5/5,
+GSE31210,Soft-BSPSD-200,Wang 2020 immune (18g),0.5618,0.6076,-0.0458,-0.1398,0.0461,0.3278,226,35,2000,paired patient-level bootstrap,17/18,
+GSE31210,Soft-BSPSD-200,L2-Cox reference,0.5618,0.6694,-0.1076,,,,226,35,0,NOT COMPUTABLE - no paired test,n/a,"per-patient linear predictors for the L2-Cox reference are not stored anywhere in the repository and are not reproducible from OLD_tcga_cox_reference_coefficients.csv (cohort-adaptive scoring); delta is a difference of point estimates only, with no valid CI or p-value"
+GSE50081,Soft-BSPSD-200,Zhou 2022 (3g),0.5442,0.5814,-0.0372,-0.1082,0.0342,0.2999,181,75,2000,paired patient-level bootstrap,3/3,
+GSE50081,Soft-BSPSD-200,Liu 2019 glycolysis (4g),0.5442,0.5285,0.0157,-0.0572,0.0857,0.6877,181,75,2000,paired patient-level bootstrap,4/4,
+GSE50081,Soft-BSPSD-200,Huang 2016 NSCLC (6g),0.5442,0.6129,-0.0687,-0.1621,0.0276,0.1519,181,75,2000,paired patient-level bootstrap,6/6,
+GSE50081,Soft-BSPSD-200,Mo 2020 hypoxia (4g),0.5442,0.5639,-0.0196,-0.0978,0.0595,0.6107,181,75,2000,paired patient-level bootstrap,4/4,
+GSE50081,Soft-BSPSD-200,Song 2022 necroptosis (5g),0.5442,0.5772,-0.033,-0.0918,0.0235,0.2319,181,75,2000,paired patient-level bootstrap,5/5,
+GSE50081,Soft-BSPSD-200,Wang 2020 immune (18g),0.5442,0.5571,-0.0128,-0.0792,0.0506,0.6747,181,75,2000,paired patient-level bootstrap,17/18,
+GSE50081,Soft-BSPSD-200,L2-Cox reference,0.5442,0.579,-0.0348,,,,181,75,0,NOT COMPUTABLE - no paired test,n/a,"per-patient linear predictors for the L2-Cox reference are not stored anywhere in the repository and are not reproducible from OLD_tcga_cox_reference_coefficients.csv (cohort-adaptive scoring); delta is a difference of point estimates only, with no valid CI or p-value"
+MEAN(4 core),Soft-BSPSD-200,Huang 2016 NSCLC (6g),,,0.024,-0.0262,0.0751,0.3808,1247,459,2000,"paired bootstrap, mean of per-cohort deltas per replicate",,cohorts resampled independently within a replicate
+MEAN(4 core),Soft-BSPSD-200,Liu 2019 glycolysis (4g),,,0.041,0.002,0.0805,0.041,1247,459,2000,"paired bootstrap, mean of per-cohort deltas per replicate",,cohorts resampled independently within a replicate
+MEAN(4 core),Soft-BSPSD-200,Mo 2020 hypoxia (4g),,,-0.0163,-0.0515,0.0149,0.3168,1247,459,2000,"paired bootstrap, mean of per-cohort deltas per replicate",,cohorts resampled independently within a replicate
+MEAN(4 core),Soft-BSPSD-200,Wang 2020 immune (18g),,,-0.0092,-0.0404,0.0224,0.5467,1247,459,2000,"paired bootstrap, mean of per-cohort deltas per replicate",,cohorts resampled independently within a replicate
+MEAN(4 core),Soft-BSPSD-200,Zhou 2022 (3g),,,0.0131,-0.0188,0.0451,0.4158,1247,459,2000,"paired bootstrap, mean of per-cohort deltas per replicate",,cohorts resampled independently within a replicate
